@@ -1,16 +1,27 @@
-## Hi there 👋
+# Good evening, I'm MonicaFisherZI61 🚀
 
-<!--
-**MonicaFisherZI61/MonicaFisherZI61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · conversational Norwegian
 
-Here are some ideas to get you started:
+I'm a computer engineering student. I break things, then fix them. Writing from Brisbane.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 📚 Learning Python and Java
+- 🧪 Exploring developer tooling
+- 📍 Around Brisbane
+
+## Who am I
+
+- 🔭 Currently building a bot for personal use
+- 📍 Based in Brisbane
+
+## Random fact
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+## When I'm not coding
+
+- Loves astronomy and bug bounties
+- Always up for a good book recommendation
+
+_Thanks for reading — feel free to look around._
